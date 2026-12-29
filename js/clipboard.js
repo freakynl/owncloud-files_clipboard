@@ -184,7 +184,7 @@ $(document).ready(function () {
                             if (clipboard.operation === 'cut') message = '<b>' + t(appid, "An error occurred during the move.") + '</b>';
                             else message = '<b>' + t(appid, "An error occurred during the copy.") + '</b>';
                             message += '<p class="files_clipboard_error">';
-                            for (var i = rejectedFiles.length - 1; i >= 0; --i) message += rejectedFiles[i] + '<br>';
+                            for (var i = rejectedFiles.length - 1; i >= 0; --i) message += escapeHTML(rejectedFiles[i]) + '<br>';
                             message += '</p>';
                             OC.Notification.showHtml(message, {type: 'error'});
                         }
